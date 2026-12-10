@@ -1,0 +1,1 @@
+{"name": "生活財務管家", "short_name": "財務管家", "start_url": "./index.html", "display": "standalone", "background_color": "#f7f4ed", "theme_color": "#315f50", "lang": "zh-Hant", "icons": [{"src": "icon.png", "sizes": "512x512", "type": "image/png"}]}
